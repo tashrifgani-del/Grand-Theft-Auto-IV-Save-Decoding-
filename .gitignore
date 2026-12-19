@@ -1,0 +1,14 @@
+# Full save files stay local: put yours in saves/ (only the small stats blocks are committed)
+saves/
+SGTA4*
+!data/stats_blocks/SGTA4*.bin
+
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.DS_Store

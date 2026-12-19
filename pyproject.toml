@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gta4stats"
+version = "0.1.0"
+description = "Read career statistics out of GTA IV / Episodes from Liberty City PC save files"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = ["pandas>=2.0"]
+
+[project.optional-dependencies]
+notebook = ["jupyter", "matplotlib>=3.7", "scikit-learn>=1.3"]
+dev = ["pytest>=7"]
+
+[project.scripts]
+gta4stats = "gta4stats.cli:main"
+
+[tool.setuptools]
+packages = ["gta4stats"]
+
+[tool.setuptools.package-data]
+gta4stats = ["stat_names.csv"]
